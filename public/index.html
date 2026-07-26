@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MP3 Downloader</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<div class="container">
+  <header>
+    <h1>MP3 Downloader</h1>
+    <p>Search any song and download as MP3</p>
+  </header>
+
+  <div class="search-box">
+    <input type="text" id="searchInput" placeholder="Search for a song or artist..." autofocus>
+    <button id="searchBtn">Search</button>
+  </div>
+
+  <div class="quality-selector">
+    <span>Quality:</span>
+    <label><input type="radio" name="quality" value="low"> Low</label>
+    <label><input type="radio" name="quality" value="medium" checked> Medium</label>
+    <label><input type="radio" name="quality" value="high"> High</label>
+  </div>
+
+  <div id="status"></div>
+
+  <div id="results" class="results"></div>
+</div>
+
+<script src="/app.js"></script>
+</body>
+</html>
